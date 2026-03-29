@@ -1,6 +1,6 @@
 # Schedule
 
-This project is divided into three sprints with approximately equal scope (30–45 hours total).
+This project is divided into three sprints.
 
 ---
 
