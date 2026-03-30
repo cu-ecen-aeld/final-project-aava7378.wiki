@@ -16,13 +16,13 @@ This project is divided into three sprints.
 
 | Sprint | Task | Assigned To | Status | Issue Link | Blockers |
 |--------|------|------------|--------|-----------|----------|
-| Sprint 1 | Simulated Telemetry Generator | Me | Not Started | #1 | None |
-| Sprint 1 | TCP Telemetry Server | Me | Not Started | #2 | #1 |
-| Sprint 1 | Telemetry File Logging | Me | Not Started | #3 | #1 |
-| Sprint 2 | Multithreading + Buffer | Me | Not Started | TBD | Sprint 1 |
-| Sprint 2 | Buildroot Integration | Me | Not Started | TBD | Sprint 1 |
-| Sprint 3 | Configurable Parameters | Me | Not Started | TBD | Sprint 2 |
-| Sprint 3 | Final Testing + Startup | Me | Not Started | TBD | Sprint 2 |
+| Sprint 1 | Simulated Telemetry Generator | Aaron Van | Not Started | [#1](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/1) | None |
+| Sprint 1 | TCP Telemetry Server | Aaron Van | Not Started | [#2](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/2) | #1 |
+| Sprint 1 | Telemetry File Logging | Aaron Van | Not Started | [#3](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/3) | #1 |
+| Sprint 2 | Multithreading + Buffer | Aaron Van | Not Started | TBD | Sprint 1 |
+| Sprint 2 | Buildroot Integration | Aaron Van | Not Started | TBD | Sprint 1 |
+| Sprint 3 | Configurable Parameters | Aaron Van | Not Started | TBD | Sprint 2 |
+| Sprint 3 | Final Testing + Startup | Aaron Van | Not Started | TBD | Sprint 2 |
 
 ---
 
