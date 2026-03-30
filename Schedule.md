@@ -6,8 +6,8 @@ This project is divided into three sprints.
 
 ## Repository Links
 
-- Final Project Repository: https://github.com/YOUR_USERNAME/YOUR_REPO
-- Project Overview Page: https://github.com/YOUR_USERNAME/YOUR_REPO/wiki/Project-Overview
+- Final Project Repository: https://github.com/cu-ecen-aeld/final-project-aava7378
+- Project Overview Page: https://github.com/cu-ecen-aeld/final-project-aava7378/wiki/Project-Overview
 - GitHub Project Board: https://github.com/YOUR_USERNAME/YOUR_REPO/projects
 
 ---
