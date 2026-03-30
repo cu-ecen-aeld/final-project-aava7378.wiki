@@ -28,15 +28,15 @@ This project is divided into three sprints.
 
 ## Sprint 1 Issues
 
-### Issue #1 – Simulated Telemetry Generator
+### [Issue #1 – Simulated Telemetry Generator](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/1)
 - Status: Not Started
 - Blockers: None
 
-### Issue #2 – TCP Telemetry Server
+### [Issue #2 – TCP Telemetry Server](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/2)
 - Status: Not Started
 - Blockers: Depends on Issue #1
 
-### Issue #3 – Telemetry File Logging
+### [Issue #3 – Telemetry File Logging](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/3) 
 - Status: Not Started
 - Blockers: Depends on Issue #1
 
