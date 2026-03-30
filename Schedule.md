@@ -19,10 +19,10 @@ This project is divided into three sprints.
 | Sprint 1 | Simulated Telemetry Generator | Aaron Van | Not Started | [#1](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/1) | None |
 | Sprint 1 | TCP Telemetry Server | Aaron Van | Not Started | [#2](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/2) | #1 |
 | Sprint 1 | Telemetry File Logging | Aaron Van | Not Started | [#3](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/3) | #1 |
-| Sprint 2 | Multithreading + Buffer | Aaron Van | Not Started | TBD | Sprint 1 |
-| Sprint 2 | Buildroot Integration | Aaron Van | Not Started | TBD | Sprint 1 |
-| Sprint 3 | Configurable Parameters | Aaron Van | Not Started | TBD | Sprint 2 |
-| Sprint 3 | Final Testing + Startup | Aaron Van | Not Started | TBD | Sprint 2 |
+| Sprint 2 | Multithreading + Buffer | Aaron Van | Todo | #4 | Sprint 1 |
+| Sprint 2 | Buildroot Integration | Aaron Van | Todo | #5 | Sprint 1 |
+| Sprint 3 | Configurable Parameters | Aaron Van | Todo | #6 | Sprint 2 |
+| Sprint 3 | Final Integration + Testing | Aaron Van| Todo | #7 | Sprint 2 |
 
 ---
 
