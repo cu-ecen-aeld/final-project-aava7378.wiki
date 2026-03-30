@@ -40,13 +40,20 @@ No additional open source projects will be used beyond:
 
 ## Previously Discussed Content
 
-This project will use concepts from previous assignments:
+This project will reuse concepts and implementation approaches from several previous assignments:
 
-- aesdsocket (TCP server design)
-- multithreading (pthread usage)
-- file I/O (logging telemetry)
-- Buildroot integration
-- synchronization (mutexes)
+- Assignment 5 (Socket Server)
+The TCP telemetry server will be based on the socket programming concepts implemented in aesdsocket, including connection handling and data transmission.
+- Assignment 6 (Threading Support)
+Multithreading will be used to handle telemetry generation, logging, and client communication concurrently, similar to the threaded socket server implementation.
+- Assignment 7 (Circular Buffer)
+A circular buffer will be used to store telemetry data efficiently, allowing safe access between threads and supporting continuous streaming.
+- Assignment 8 (Character Driver + Multithreading)
+Concepts from the character driver and synchronization will influence how telemetry data is structured and accessed, especially if extended to a device-style interface.
+- Assignment 9 (Advanced Char Driver Operations)
+Advanced operations such as ioctl-style configuration may be implemented to allow dynamic control of telemetry parameters.
+- Assignment 4 (Buildroot Environment)
+Buildroot will be used to build and deploy the embedded Linux system and integrate the telemetry application.
 
 ---
 
