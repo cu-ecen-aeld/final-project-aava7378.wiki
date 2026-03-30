@@ -9,6 +9,7 @@ This project is divided into three sprints.
 - Final Project Repository: https://github.com/cu-ecen-aeld/final-project-aava7378
 - Project Overview Page: https://github.com/cu-ecen-aeld/final-project-aava7378/wiki/Project-Overview
 - GitHub Project Board: https://github.com/YOUR_USERNAME/YOUR_REPO/projects
+- Project Schedule: https://github.com/users/aava7378/projects/1
 
 ---
 
@@ -47,4 +48,4 @@ This project is divided into three sprints.
 - All Sprint 1 issues have been created and assigned
 - Definition of Done included in each issue
 - Dependencies (blockers) identified
-- No tasks have started yet (proposal phase)
+- No tasks have started yet 
