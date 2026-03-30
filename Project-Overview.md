@@ -85,7 +85,7 @@ All code will be stored in this repository:
 - logging system
 
 Repository link:
-[PASTE YOUR REPO LINK HERE]
+https://github.com/cu-ecen-aeld/final-project-aava7378
 
 No additional repositories are required.
 
@@ -99,4 +99,4 @@ This is an individual project.
 
 ## Schedule Page
 
-[ADD LINK TO SCHEDULE PAGE HERE]
+https://github.com/cu-ecen-aeld/final-project-aava7378/wiki/Schedule
