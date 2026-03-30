@@ -1,6 +1,6 @@
 # Project Overview
 
-## Overview (Goals and Motivation)
+## Overview
 
 This project implements an Embedded Linux Telemetry Monitoring System using simulated sensor data. The system generates telemetry values such as temperature, voltage, and current, logs the data to a file, and streams it to a client via a TCP socket for real-time monitoring in a terminal.
 
