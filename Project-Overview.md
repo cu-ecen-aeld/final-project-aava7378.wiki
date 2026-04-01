@@ -2,9 +2,9 @@
 
 ## Overview
 
-This project implements an Embedded Linux Telemetry Monitoring System using simulated sensor data. The system generates telemetry values such as temperature, voltage, and current, logs the data to a file, and streams it to a client via a TCP socket for real-time monitoring in a terminal.
+This project implements an Embedded Linux Telemetry Acquisition and Live Monitoring System using an STM32F103RB microcontroller and a Raspberry Pi 4. The STM32 collects voltage and current telemetry data and transmits it to the Raspberry Pi 4, where the data is received, logged, and displayed on a live plot for real-time monitoring.
 
-The motivation for this project is to demonstrate a complete embedded Linux system integrating user-space applications, networking, and system-level design. The project simulates a real-world monitoring system without requiring physical sensors or a graphical interface.
+The motivation for this project is to demonstrate a complete embedded telemetry pipeline integrating microcontroller-based data acquisition with an embedded Linux monitoring platform. The project combines hardware interfacing, real-time data communication, logging, and live visualization in a practical embedded system.
 
 ---
 
@@ -21,20 +21,22 @@ Buildroot will be used to generate the embedded Linux system.
 
 ## Hardware Platform
 
-The project will run on:
+The project will use the following hardware platforms:
 
-- QEMU (qemuarm64)
+- **STM32F103RB** microcontroller board for voltage and current telemetry acquisition
+- **Raspberry Pi 4** as the embedded Linux host platform for telemetry logging and live plotting
 
-This platform is supported by Buildroot and does not require physical hardware since telemetry data is simulated.
+The Raspberry Pi 4 will run the main embedded Linux application. The STM32F103RB will act as the telemetry source and communicate with the Raspberry Pi 4 over UART.
 
 ---
 
 ## Open Source Projects Used
 
-No additional open source projects will be used beyond:
+The project is expected to use the following open source components:
 
 - Buildroot base system
-- Standard Linux libraries (pthreads, sockets, file I/O)
+- Standard Linux libraries for sockets, threading, and file I/O
+- Python plotting libraries on the Raspberry Pi 4 for live telemetry visualization
 
 ---
 
@@ -42,18 +44,23 @@ No additional open source projects will be used beyond:
 
 This project will reuse concepts and implementation approaches from several previous assignments:
 
-- Assignment 5 (Socket Server)
-The TCP telemetry server will be based on the socket programming concepts implemented in aesdsocket, including connection handling and data transmission.
-- Assignment 6 (Threading Support)
-Multithreading will be used to handle telemetry generation, logging, and client communication concurrently, similar to the threaded socket server implementation.
-- Assignment 7 (Circular Buffer)
-A circular buffer will be used to store telemetry data efficiently, allowing safe access between threads and supporting continuous streaming.
-- Assignment 8 (Character Driver + Multithreading)
-Concepts from the character driver and synchronization will influence how telemetry data is structured and accessed, especially if extended to a device-style interface.
-- Assignment 9 (Advanced Char Driver Operations)
-Advanced operations such as ioctl-style configuration may be implemented to allow dynamic control of telemetry parameters.
-- Assignment 4 (Buildroot Environment)
-Buildroot will be used to build and deploy the embedded Linux system and integrate the telemetry application.
+- **Assignment 4 (Buildroot Environment Bringup)**  
+  Buildroot concepts will be used for configuring the embedded Linux environment on the Raspberry Pi 4.
+
+- **Assignment 5 (Native and Embedded Socket Server)**  
+  Communication and server design concepts from `aesdsocket` will influence telemetry reception and transport design.
+
+- **Assignment 6 (Socket Server Threading Support)**  
+  Multithreading will be used for telemetry reception, logging, and live plotting support.
+
+- **Assignment 7 (Circular Buffer Implementation)**  
+  Circular buffer concepts may be used to store recent telemetry samples for plotting and logging.
+
+- **Assignment 8 (Char Driver and Multithreading)**  
+  Synchronization and structured data handling concepts will support safe access to telemetry data.
+
+- **Assignment 9 (Advanced Char Driver Operations)**  
+  Advanced interface ideas such as runtime configuration may influence how telemetry parameters are adjusted.
 
 ---
 
@@ -61,11 +68,11 @@ Buildroot will be used to build and deploy the embedded Linux system and integra
 
 This project introduces:
 
-- simulated telemetry data generation
-- real-time data streaming over TCP
-- multi-client handling
-- continuous logging system
-- configurable telemetry parameters
+- STM32-based voltage and current telemetry acquisition
+- Serial communication between a microcontroller and embedded Linux host
+- Live plotting of telemetry data on the Raspberry Pi 4
+- Integration of hardware data acquisition with embedded Linux monitoring
+- Real-time telemetry logging and display
 
 ---
 
@@ -79,15 +86,18 @@ This project is not shared with another course.
 
 All code will be stored in this repository:
 
-- Buildroot integration
-- telemetry generator
-- TCP server
-- logging system
+- Raspberry Pi 4 embedded Linux application
+- telemetry reception and logging code
+- live plotting application
+- Buildroot integration files
+- project documentation and wiki pages
+
+STM32 firmware used for telemetry transmission may also be referenced from this repository or linked separately if needed.
 
 Repository link:
 https://github.com/cu-ecen-aeld/final-project-aava7378
 
-No additional repositories are required.
+No additional repositories are currently required.
 
 ---
 
