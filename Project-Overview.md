@@ -78,7 +78,7 @@ This project introduces:
 
 ## Shared Material
 
-This project is not shared with another course.
+This project is not shared with another course, but similar ideas to my Capstone class where telemetry is gathered and displayed in a live plot.
 
 ---
 
