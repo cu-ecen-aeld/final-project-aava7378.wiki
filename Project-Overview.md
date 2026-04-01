@@ -10,7 +10,6 @@ The motivation for this project is to demonstrate a complete embedded telemetry 
 
 ## System Diagram
 <img width="486" height="371" alt="AESLD_Final_proj_block_diagram" src="https://github.com/user-attachments/assets/239417e4-db1e-4e90-b9ed-0056cc6b5f07" />
-<img width="486" height="371" alt="AESLD_Final_proj_block_diagram" src="https://github.com/user-attachments/assets/239417e4-db1e-4e90-b9ed-0056cc6b5f07" />
 
 
 ---
