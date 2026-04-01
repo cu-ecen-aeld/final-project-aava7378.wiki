@@ -16,11 +16,12 @@ This project is divided into three sprints.
 
 | Sprint | Task | Assigned To | Status | Issue Link | Blockers |
 |--------|------|------------|--------|-----------|----------|
-| Sprint 1 | Simulated Telemetry Generator | Aaron Van | Todo | [#1](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/1) | None |
-| Sprint 1 | TCP Telemetry Server | Aaron Van | Todo | [#2](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/2) | #1 |
-| Sprint 1 | Telemetry File Logging | Aaron Van | Todo | [#3](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/3) | #1 |
-| Sprint 2 | Multithreading + Buffer | Aaron Van | Todo | [#4](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/4) | Sprint 1 |
-| Sprint 2 | Buildroot Integration | Aaron Van | Todo | [#5](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/5) | Sprint 1 |
+| Sprint 1 | STM32 Telemetry Acquisition and PWM Output | Aaron Van | Todo | [#1](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/1) | None |
+| Sprint 1 | Raspberry Pi 5 UART Telemetry Reception | Aaron Van | Todo | [#2](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/2) | #1 |
+| Sprint 1 | Telemetry File Logging on Raspberry Pi 5 | Aaron Van | Todo | [#3](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/3) | #1 |
+| Sprint 2 | Multithreaded Telemetry Buffer on Raspberry Pi 5 | Aaron Van | Todo | [#4](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/4) | Sprint 1 |
+| Sprint 2 | Live Plot Display on Raspberry Pi 5 | Aaron Van | Todo | [#5](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/5) | Sprint 1 |
+| Sprint 2 | Buildroot Integration for Raspberry Pi 5 | Aaron Van | Todo | [#8](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/8) | Sprint 1 |
 | Sprint 3 | Configurable Parameters | Aaron Van | Todo | [#6](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/6) | Sprint 2 |
 | Sprint 3 | Final Integration + Testing | Aaron Van| Todo | [#7](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/7) | Sprint 2 |
 
