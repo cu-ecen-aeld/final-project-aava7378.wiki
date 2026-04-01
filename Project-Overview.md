@@ -9,7 +9,7 @@ The motivation for this project is to demonstrate a complete embedded telemetry 
 ---
 
 ## System Diagram
-<img width="320" height="365" alt="Final_Prop_AESD" src="https://github.com/user-attachments/assets/cafd0f72-08e6-4a7f-b854-2c3d92ba5f78" />
+<img width="309" height="374" alt="Updated_telemetry_ss" src="https://github.com/user-attachments/assets/46448c1e-5679-4af1-a8e9-a6e6f0453a71" />
 
 ---
 
