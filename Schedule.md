@@ -29,15 +29,15 @@ This project is divided into three sprints.
 
 ## Sprint 1 Issues
 
-### [Issue #1 – Simulated Telemetry Generator](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/1)
+### [Issue #1 – STM32 Telemetry Acquisition and PWM Output](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/1)
 - Status: Not Started
 - Blockers: None
 
-### [Issue #2 – TCP Telemetry Server](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/2)
+### [Issue #2 – Raspberry Pi 5 UART Telemetry Reception](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/2)
 - Status: Not Started
 - Blockers: Depends on Issue #1
 
-### [Issue #3 – Telemetry File Logging](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/3) 
+### [Issue #3 – Telemetry File Logging on Raspberry Pi 5](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/3) 
 - Status: Not Started
 - Blockers: Depends on Issue #1
 
