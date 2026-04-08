@@ -2,9 +2,9 @@
 
 ## Overview
 
-This project implements an Embedded Linux Telemetry Acquisition and Live Monitoring System using an STM32F103RB microcontroller and a Raspberry Pi 4. The STM32 collects voltage and current telemetry data and transmits it to the Raspberry Pi 4, where the data is received, logged, and displayed on a live plot for real-time monitoring.
+This project implements an Embedded Linux Fan Control and Telemetry Monitoring System using an STM32F103RB microcontroller and a Raspberry Pi 4. The STM32 reads a potentiometer input using its ADC and uses this input to control a PWM signal that drives a fan. The STM32 also transmits telemetry data—including system voltage, potentiometer voltage, potentiometer percentage, and PWM duty cycle—to the Raspberry Pi 4, where the data is received, logged, and displayed on a live plot for real-time monitoring.
 
-The motivation for this project is to demonstrate a complete embedded telemetry pipeline integrating microcontroller-based data acquisition with an embedded Linux monitoring platform. The project combines hardware interfacing, real-time data communication, logging, and live visualization in a practical embedded system.
+The motivation for this project is to demonstrate a complete embedded control and telemetry pipeline integrating microcontroller-based sensing and control with an embedded Linux monitoring platform. The project combines hardware interfacing, real-time data communication, control systems (PWM-based actuation), logging, and live visualization in a practical embedded system.
 
 ---
 
