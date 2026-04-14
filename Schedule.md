@@ -48,7 +48,5 @@ This project is divided into three sprints.
 
 ## Progress Tracking
 
-- All Sprint 1 issues have been created and assigned
-- Definition of Done included in each issue
-- Dependencies (blockers) identified
-- No tasks have started yet 
+- Working on Sprint 3 issues
+- Had problems implementing live plotting with buildroot (uses matlib which is a very big package for buildroot)
