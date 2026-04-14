@@ -30,16 +30,19 @@ This project is divided into three sprints.
 ## Sprint 1 Issues
 
 ### [Issue #1 – STM32 Telemetry Acquisition and PWM Output](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/1)
-- Status: Not Started
+- Status: Done
 - Blockers: None
 
 ### [Issue #2 – Raspberry Pi 5 UART Telemetry Reception](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/2)
-- Status: Not Started
+- Status: NDone
 - Blockers: Depends on Issue #1
 
 ### [Issue #3 – Telemetry File Logging on Raspberry Pi 5](https://github.com/cu-ecen-aeld/final-project-aava7378/issues/3) 
-- Status: Not Started
+- Status: Done
 - Blockers: Depends on Issue #1
+
+
+
 
 ---
 
