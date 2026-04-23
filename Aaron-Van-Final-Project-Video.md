@@ -13,7 +13,7 @@ Key contributions include:
 
 ## Video Outline
 
-video link
+Google Drive Link: https://drive.google.com/file/d/1tylzXQFd-dwpCpEQ25rD6ITRBaWueWDF/view?usp=sharing
 
 The video demonstrates:
 
