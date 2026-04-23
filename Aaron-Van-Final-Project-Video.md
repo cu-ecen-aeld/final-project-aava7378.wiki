@@ -72,11 +72,6 @@ The most important topics I learned from this project were:
   - Because I only saved my custom packages and not the complete build environment, someone else cannot fully reproduce my build from the repository alone.
   - In future projects, I would keep the full Buildroot configuration, external tree, and build instructions under version control so the system can be recreated from scratch.
 
-- **Data Interface Consistency Matters**
-  - Another lesson learned was the importance of keeping a consistent interface between firmware output, parser logic, and the web UI.
-  - Even small differences in field ordering, names, or units can break the full telemetry pipeline.
-  - Defining the data format clearly early in development would have reduced debugging time.
-
 - **Debugging**
   - Logging raw serial data, checking parsed values, and validating data before sending it to the UI were all very important for debugging.
   - Having multiple ways to inspect system behavior made it easier to isolate issues and confirm where failures were occurring.
