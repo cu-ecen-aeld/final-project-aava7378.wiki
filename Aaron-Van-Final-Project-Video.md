@@ -77,11 +77,6 @@ The most important topics I learned from this project were:
   - Even small differences in field ordering, names, or units can break the full telemetry pipeline.
   - Defining the data format clearly early in development would have reduced debugging time.
 
-- **System Integration Is Often Harder Than Individual Development**
-  - Many of the individual components worked correctly on their own, but integrating them together was the most difficult part of the project.
-  - End-to-end validation exposed problems that were not obvious when testing firmware, parsing, or visualization separately.
-  - This reinforced the importance of testing the complete system regularly during development rather than waiting until the end.
-
-- **Debugging Visibility Is Extremely Valuable**
+- **Debugging**
   - Logging raw serial data, checking parsed values, and validating data before sending it to the UI were all very important for debugging.
   - Having multiple ways to inspect system behavior made it easier to isolate issues and confirm where failures were occurring.
